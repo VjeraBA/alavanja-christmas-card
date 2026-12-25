@@ -143,8 +143,16 @@
         font-weight: 700;
         color: var(--gold-soft);
       }
+      .wishes-you {
+        margin: 8px 0 0;
+        text-align: center;
+        font-family: "Playfair Display", Georgia, serif;
+        font-style: italic;
+        font-size: clamp(1.05rem, 2.6vw, 1.3rem);
+        color: var(--gold-soft);
+      }
       h1 {
-        margin: 10px 0 0;
+        margin: 6px 0 0;
         text-align: center;
         font-family: "Great Vibes", cursive;
         font-weight: 400;
@@ -536,15 +544,16 @@
           </div>
         </div>
         <p class="eyebrow">Obitelj Alavanja</p>
+        <p class="wishes-you">želi vam</p>
         <h1>Sretan Božić!</h1>
-        <p class="subtitle">i sretna nova godina — neka vam 2027. donese zdravlja, mira<br />i puno razloga za smijeh</p>
+        <p class="subtitle">i sretnu novu godinu — neka vam 2027. donese zdravlja, mira<br />i puno razloga za smijeh</p>
 
         <div class="ornament" aria-hidden="true">✦</div>
 
         <p class="intro">
           Dragi naši prijatelji i draga familijo,<br />
-          iz našeg toplog kutka šaljemo vam najljepše želje za <strong>Božić</strong>,
-          a onda i za <strong>novu godinu</strong>.
+          iz našeg toplog kutka šaljemo vam najljepše želje za<br />
+          <strong>Božić</strong> i <strong>novu godinu</strong>.
         </p>
 
         <section class="photos" aria-label="Obiteljske fotografije nekad i danas">
@@ -638,9 +647,10 @@
             docTitle: "Obiteljska blagdanska čestitka — obitelj Alavanja",
             metaDescription: "Interaktivna blagdanska čestitka obitelji Alavanja: sretan Božić, Silvestrovo i nova godina svim prijateljima i familiji.",
             eyebrow: "Obitelj Alavanja",
+            wishesYou: "želi vam",
             title: "Sretan Božić!",
-            subtitle: "i sretna nova godina — neka vam 2027. donese zdravlja, mira<br />i puno razloga za smijeh",
-            intro: "Dragi naši prijatelji i draga familijo,<br />iz našeg toplog kutka šaljemo vam najljepše želje za <strong>Božić</strong>, a onda i za <strong>novu godinu</strong>.",
+            subtitle: "i sretnu novu godinu — neka vam 2027. donese zdravlja, mira<br />i puno razloga za smijeh",
+            intro: "Dragi naši prijatelji i draga familijo,<br />iz našeg toplog kutka šaljemo vam najljepše želje za<br /><strong>Božić</strong> i <strong>novu godinu</strong>.",
             photosLabel: "Obiteljske fotografije nekad i danas",
             photoThenLabel: "Fotografija nekad — kliknite za vatromet",
             photoThenAlt: "Obitelj Alavanja nekad: mama, tata i mali sin u božićnim kapama ispred ukrašenog ormara",
@@ -682,9 +692,10 @@
             docTitle: "Family holiday greeting — the Alavanja family",
             metaDescription: "An interactive holiday greeting from the Alavanja family: Merry Christmas, New Year's Eve and a happy new year to all our friends and family.",
             eyebrow: "The Alavanja family",
+            wishesYou: "wishes you",
             title: "Merry Christmas!",
             subtitle: "and a happy new year — may 2027 bring you health, peace<br />and plenty of reasons to smile",
-            intro: "Dear friends and dear family,<br />from our cosy corner we send you our warmest wishes for <strong>Christmas</strong>, and then for the <strong>new year</strong> too.",
+            intro: "Dear friends and dear family,<br />from our cosy corner we send you our warmest wishes for<br /><strong>Christmas</strong> and the <strong>new year</strong>.",
             photosLabel: "Family photos, then and now",
             photoThenLabel: "Photo from back then — click for fireworks",
             photoThenAlt: "The Alavanja family back then: mum, dad and their little son in Christmas hats in front of a decorated wardrobe",
@@ -1169,6 +1180,7 @@
             btnEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
 
             setText(".eyebrow", s.eyebrow);
+            setText(".wishes-you", s.wishesYou);
             setText("h1", s.title);
             setHtml(".subtitle", s.subtitle);
             setHtml(".intro", s.intro);
